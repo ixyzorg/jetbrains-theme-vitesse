@@ -1,0 +1,43 @@
+<idea-plugin>
+    <id>org.ixyz.vitesse.theme</id>
+    <name>Vitesse Islands Theme</name>
+    <vendor url="https://ixyz.org">MasonFu</vendor>
+
+    <description><![CDATA[
+    <p>A faithful, calm, low-glare port of <a href="https://github.com/antfu/vscode-theme-vitesse">Anthony Fu's Vitesse Theme</a>
+    crafted specifically for the <b>JetBrains Islands UI (2025.3+)</b> across all JetBrains IDEs.</p>
+
+    <h3>Included Variants</h3>
+    <ul>
+      <li><b>Vitesse Dark</b> — Deep charcoal canvas (<code>#121212</code>) with soft organic syntax accents</li>
+      <li><b>Vitesse Dark Soft</b> — Lower-contrast warm charcoal (<code>#222222</code>) for long coding sessions</li>
+      <li><b>Vitesse Black</b> — Pure OLED black surfaces (<code>#000000</code>) with subtle <code>#141414</code> Islands layering</li>
+      <li><b>Vitesse Light</b> — Crisp paper white (<code>#ffffff</code>) framed by warm soft canvas (<code>#f1f0e9</code>)</li>
+      <li><b>Vitesse Light Soft</b> — Warm eye-friendly paper tone (<code>#f1f0e9</code>) with muted contrast</li>
+    </ul>
+
+    <h3>Highlights</h3>
+    <ul>
+      <li>Native inheritance from <code>Islands Dark</code> and <code>Islands Light</code> with borderless stripes, harmonized tabs, and alternative contrast support</li>
+      <li>Comprehensive editor color schemes for Java, Kotlin, TypeScript, JavaScript, JSX/TSX, Vue, HTML, CSS/Sass, JSON, YAML, Markdown, SQL, Diff/VCS, and ANSI 16-color Terminal</li>
+    </ul>
+    ]]></description>
+
+    <change-notes><![CDATA[
+    <h3>1.0.0</h3>
+    <ul>
+      <li>Initial release featuring all 5 official Vitesse variants built natively for JetBrains Islands UI (2025.3+).</li>
+      <li>Full semantic color schemes covering Java, Kotlin, Web (TS/JS/Vue/HTML/CSS), JSON, YAML, Markdown, SQL, Terminal, and Diff.</li>
+    </ul>
+    ]]></change-notes>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="org.ixyz.vitesse.dark" path="/themes/vitesse-dark.theme.json"/>
+        <themeProvider id="org.ixyz.vitesse.dark-soft" path="/themes/vitesse-dark-soft.theme.json"/>
+        <themeProvider id="org.ixyz.vitesse.black" path="/themes/vitesse-black.theme.json"/>
+        <themeProvider id="org.ixyz.vitesse.light" path="/themes/vitesse-light.theme.json"/>
+        <themeProvider id="org.ixyz.vitesse.light-soft" path="/themes/vitesse-light-soft.theme.json"/>
+    </extensions>
+</idea-plugin>
