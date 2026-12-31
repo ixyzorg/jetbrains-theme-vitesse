@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>org.ixyz.vitesse.theme</id>
     <name>Vitesse Islands Theme</name>
-    <vendor url="https://ixyz.org">MasonFu</vendor>
+    <vendor url="https://github.com/ixyzorg">MasonFu</vendor>
 
     <description><![CDATA[
     <p>A faithful, calm, low-glare port of <a href="https://github.com/antfu/vscode-theme-vitesse">Anthony Fu's Vitesse Theme</a>

@@ -56,5 +56,5 @@
 ## 致谢与协议
 
 - 配色方案与极简设计美学源自 **[Anthony Fu（antfu）](https://github.com/antfu)** 的开源项目 [antfu/vscode-theme-vitesse](https://github.com/antfu/vscode-theme-vitesse)（MIT 协议）。
-- JetBrains Islands UI 移植版由 **[MasonFu](https://ixyz.org)** 维护。
+- JetBrains Islands UI 移植版由 **[MasonFu](https://github.com/ixyzorg)** 维护。
 - 基于 [MIT License](LICENSE) 开源。

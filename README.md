@@ -56,5 +56,5 @@ Works across all JetBrains IDEs (`2025.3+`): IntelliJ IDEA, WebStorm, PyCharm, G
 ## Credits & License
 
 - Original theme design and color palette by **[Anthony Fu](https://github.com/antfu)** — ported from [antfu/vscode-theme-vitesse](https://github.com/antfu/vscode-theme-vitesse) (MIT License).
-- JetBrains Islands UI port by **[MasonFu](https://ixyz.org)**.
+- JetBrains Islands UI port by **[MasonFu](https://github.com/ixyzorg)**.
 - Licensed under the [MIT License](LICENSE).

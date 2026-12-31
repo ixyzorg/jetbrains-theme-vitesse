@@ -46,7 +46,7 @@ intellijPlatform {
 
         vendor {
             name = "MasonFu"
-            url = "https://ixyz.org"
+            url = "https://github.com/ixyzorg"
         }
 
         ideaVersion {
