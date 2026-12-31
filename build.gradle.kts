@@ -1,4 +1,5 @@
 import vitesse.GenerateThemesTask
+import vitesse.GitChangelog
 import vitesse.VerifyThemesTask
 
 plugins {
@@ -39,6 +40,9 @@ intellijPlatform {
         id = providers.gradleProperty("pluginId")
         name = providers.gradleProperty("pluginName")
         version = providers.gradleProperty("pluginVersion")
+        changeNotes = providers.gradleProperty("pluginVersion").map { ver ->
+            GitChangelog.toHtml(projectDir, ver)
+        }
 
         vendor {
             name = "MasonFu"

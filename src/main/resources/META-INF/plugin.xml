@@ -23,14 +23,6 @@
     </ul>
     ]]></description>
 
-    <change-notes><![CDATA[
-    <h3>1.0.0</h3>
-    <ul>
-      <li>Initial release featuring all 5 official Vitesse variants built natively for JetBrains Islands UI (2025.3+).</li>
-      <li>Full semantic color schemes covering Java, Kotlin, Web (TS/JS/Vue/HTML/CSS), JSON, YAML, Markdown, SQL, Terminal, and Diff.</li>
-    </ul>
-    ]]></change-notes>
-
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">

@@ -62,11 +62,13 @@ Workflows under `.github/workflows/`:
    - **Optional (Plugin Signing)**: `CERTIFICATE_CHAIN`, `PRIVATE_KEY`, `PRIVATE_KEY_PASSWORD` (see [JetBrains Plugin Signing](https://plugins.jetbrains.com/docs/intellij/plugin-signing.html); skipped automatically when unset).
 
 ### Release Checklist
-1. Update `pluginVersion` in `gradle.properties`.
-2. Update `CHANGELOG.md` and `<change-notes>` in `src/main/resources/META-INF/plugin.xml`.
-3. Run `./gradlew generateThemes check buildPlugin`.
-4. Commit, tag, and push:
+Changelogs are **100% automated** — `buildSrc/src/main/kotlin/vitesse/GitChangelog.kt` injects HTML `<change-notes>` into `plugin.xml` from Git commits since the previous `v*` tag, and `release.yml` auto-generates GitHub Release notes.
+
+1. Update `pluginVersion` in `gradle.properties` (and run `./gradlew generateThemes verifyThemes` if palette/generators changed).
+2. Commit, tag, and push:
    ```bash
+   git add -A
+   git commit -m "chore: release v1.0.1"
    git tag v1.0.1
    git push origin main --tags
    ```
