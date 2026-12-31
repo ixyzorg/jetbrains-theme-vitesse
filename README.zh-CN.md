@@ -10,13 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://plugins.jetbrains.com/"><img src="https://img.shields.io/badge/JetBrains-2025.3%2B-4d9375?style=flat-square&logo=jetbrains&logoColor=white" alt="JetBrains 2025.3+" /></a>
+  <a href="https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme"><img src="https://img.shields.io/badge/JetBrains-2025.3%2B-4d9375?style=flat-square&logo=jetbrains&logoColor=white" alt="JetBrains 2025.3+" /></a>
+  <a href="https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme"><img src="https://img.shields.io/jetbrains/plugin/v/38047?style=flat-square&color=4d9375" alt="Marketplace Version" /></a>
+  <a href="https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme"><img src="https://img.shields.io/jetbrains/plugin/d/38047?style=flat-square&color=6394bf" alt="Marketplace Downloads" /></a>
   <a href="https://github.com/antfu/vscode-theme-vitesse"><img src="https://img.shields.io/badge/Based%20on-antfu%2Fvscode--theme--vitesse-4d9375?style=flat-square&logo=github" alt="Based on antfu/vscode-theme-vitesse" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-6394bf?style=flat-square" alt="MIT License" /></a>
-  <!-- 上架 JetBrains Marketplace 后取消注释并将 PLUGIN_ID 替换为数字插件 ID：
-  <a href="https://plugins.jetbrains.com/plugin/PLUGIN_ID"><img src="https://img.shields.io/jetbrains/plugin/v/PLUGIN_ID?style=flat-square&color=4d9375" alt="Marketplace Version" /></a>
-  <a href="https://plugins.jetbrains.com/plugin/PLUGIN_ID"><img src="https://img.shields.io/jetbrains/plugin/d/PLUGIN_ID?style=flat-square&color=6394bf" alt="Marketplace Downloads" /></a>
-  -->
 </p>
 
 <p align="center">
@@ -47,7 +45,7 @@
 适用于全系 JetBrains IDE（`2025.3+`）：IntelliJ IDEA、WebStorm、PyCharm、GoLand、RustRover、DataGrip、Rider、CLion 等。
 
 ### 插件市场安装
-1. 打开 **设置（Settings）→ 插件（Plugins）→ Marketplace**。
+1. 打开 **设置（Settings）→ 插件（Plugins）→ Marketplace**（或前往 [JetBrains Marketplace 页面](https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme)）。
 2. 搜索 **Vitesse Islands Theme** 并点击 **安装**。
 3. 在 **设置 → 外观与行为 → 外观 → 主题** 中切换任意变体。
 

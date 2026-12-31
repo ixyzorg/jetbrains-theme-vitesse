@@ -10,13 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://plugins.jetbrains.com/"><img src="https://img.shields.io/badge/JetBrains-2025.3%2B-4d9375?style=flat-square&logo=jetbrains&logoColor=white" alt="JetBrains 2025.3+" /></a>
+  <a href="https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme"><img src="https://img.shields.io/badge/JetBrains-2025.3%2B-4d9375?style=flat-square&logo=jetbrains&logoColor=white" alt="JetBrains 2025.3+" /></a>
+  <a href="https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme"><img src="https://img.shields.io/jetbrains/plugin/v/38047?style=flat-square&color=4d9375" alt="Marketplace Version" /></a>
+  <a href="https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme"><img src="https://img.shields.io/jetbrains/plugin/d/38047?style=flat-square&color=6394bf" alt="Marketplace Downloads" /></a>
   <a href="https://github.com/antfu/vscode-theme-vitesse"><img src="https://img.shields.io/badge/Based%20on-antfu%2Fvscode--theme--vitesse-4d9375?style=flat-square&logo=github" alt="Based on antfu/vscode-theme-vitesse" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-6394bf?style=flat-square" alt="MIT License" /></a>
-  <!-- Uncomment after JetBrains Marketplace approval (replace PLUGIN_ID):
-  <a href="https://plugins.jetbrains.com/plugin/PLUGIN_ID"><img src="https://img.shields.io/jetbrains/plugin/v/PLUGIN_ID?style=flat-square&color=4d9375" alt="Marketplace Version" /></a>
-  <a href="https://plugins.jetbrains.com/plugin/PLUGIN_ID"><img src="https://img.shields.io/jetbrains/plugin/d/PLUGIN_ID?style=flat-square&color=6394bf" alt="Marketplace Downloads" /></a>
-  -->
 </p>
 
 <p align="center">
@@ -47,7 +45,7 @@
 Works across all JetBrains IDEs (`2025.3+`): IntelliJ IDEA, WebStorm, PyCharm, GoLand, RustRover, DataGrip, Rider, CLion, etc.
 
 ### JetBrains Marketplace
-1. Open **Settings / Preferences → Plugins → Marketplace**.
+1. Open **Settings / Preferences → Plugins → Marketplace** (or install from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/38047-vitesse-islands-theme)).
 2. Search for **Vitesse Islands Theme** and click **Install**.
 3. Switch theme under **Settings → Appearance & Behavior → Appearance → Theme**.
 
